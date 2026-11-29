@@ -1,0 +1,82 @@
+[
+  {
+    "id": "planning",
+    "label": "기획",
+    "description": "문제 정의, AI 도입 판단, 모델·구조 선택 기준",
+    "color": {
+      "ink": "#8A5A12",
+      "soft": "#FFF5DB",
+      "tape": "#F0D48C"
+    }
+  },
+  {
+    "id": "ai",
+    "label": "AI·에이전트",
+    "description": "프롬프트, RAG, 메모리, 가드레일 등 AI 기능과 에이전트 구현",
+    "color": {
+      "ink": "#6D4499",
+      "soft": "#F2EBFA",
+      "tape": "#C9B2E4"
+    }
+  },
+  {
+    "id": "data",
+    "label": "데이터·ML",
+    "description": "데이터 전처리·분석, 모델 학습과 예측 검증",
+    "color": {
+      "ink": "#17675F",
+      "soft": "#E4F4F1",
+      "tape": "#99D5CB"
+    }
+  },
+  {
+    "id": "dev",
+    "label": "서비스 개발",
+    "description": "서비스 구조, 화면·서버·DB 설계와 구현",
+    "color": {
+      "ink": "#335E9E",
+      "soft": "#EAF0FA",
+      "tape": "#AEC4EA"
+    }
+  },
+  {
+    "id": "infra",
+    "label": "인프라·개발",
+    "description": "개발 도구, 실행 환경, CI·배포와 코드 관리",
+    "color": {
+      "ink": "#9A4F24",
+      "soft": "#FFF0E5",
+      "tape": "#EABD9B"
+    }
+  },
+  {
+    "id": "ops",
+    "label": "테스트·운영",
+    "description": "평가·테스트, 관측과 장애 추적, 운영 품질",
+    "color": {
+      "ink": "#41662C",
+      "soft": "#EEF5E7",
+      "tape": "#BAD59F"
+    }
+  },
+  {
+    "id": "ax",
+    "label": "AX",
+    "description": "조직의 AI 전환: 거버넌스, 성과 측정, 산업별 도입",
+    "color": {
+      "ink": "#9C3D65",
+      "soft": "#FCEAF2",
+      "tape": "#EAAFC8"
+    }
+  },
+  {
+    "id": "emerging",
+    "label": "신기술·트렌드",
+    "description": "새로 등장한 기술이 무엇이고 무엇을 바꾸는지: Physical AI, 디지털 트윈, 양자 컴퓨팅 등",
+    "color": {
+      "ink": "#12657C",
+      "soft": "#E4F3F8",
+      "tape": "#96CEE0"
+    }
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "planning",
+    "label": "Planning",
+    "description": "Problem framing, AI adoption decisions, model and architecture choices",
+    "color": {
+      "ink": "#8A5A12",
+      "soft": "#FFF5DB",
+      "tape": "#F0D48C"
+    }
+  },
+  {
+    "id": "ai",
+    "label": "AI & agents",
+    "description": "AI features and agents: prompts, RAG, memory, guardrails",
+    "color": {
+      "ink": "#6D4499",
+      "soft": "#F2EBFA",
+      "tape": "#C9B2E4"
+    }
+  },
+  {
+    "id": "data",
+    "label": "Data & ML",
+    "description": "Data preparation and analysis, model training and validation",
+    "color": {
+      "ink": "#17675F",
+      "soft": "#E4F4F1",
+      "tape": "#99D5CB"
+    }
+  },
+  {
+    "id": "dev",
+    "label": "Service development",
+    "description": "Service architecture, frontend, server and DB design",
+    "color": {
+      "ink": "#335E9E",
+      "soft": "#EAF0FA",
+      "tape": "#AEC4EA"
+    }
+  },
+  {
+    "id": "infra",
+    "label": "Infra & tooling",
+    "description": "Dev tools, runtime environments, CI/CD and code upkeep",
+    "color": {
+      "ink": "#9A4F24",
+      "soft": "#FFF0E5",
+      "tape": "#EABD9B"
+    }
+  },
+  {
+    "id": "ops",
+    "label": "Testing & operations",
+    "description": "Evaluation and testing, observability, operational quality",
+    "color": {
+      "ink": "#41662C",
+      "soft": "#EEF5E7",
+      "tape": "#BAD59F"
+    }
+  },
+  {
+    "id": "ax",
+    "label": "AX",
+    "description": "Organizational AI transformation: governance, impact, industry adoption",
+    "color": {
+      "ink": "#9C3D65",
+      "soft": "#FCEAF2",
+      "tape": "#EAAFC8"
+    }
+  },
+  {
+    "id": "emerging",
+    "label": "Emerging tech",
+    "description": "What new technologies are and what they change: Physical AI, digital twins, quantum computing, and more",
+    "color": {
+      "ink": "#12657C",
+      "soft": "#E4F3F8",
+      "tape": "#96CEE0"
+    }
+  }
+]
