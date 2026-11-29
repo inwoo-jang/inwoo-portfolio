@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Pearl Cradle</title>
+  <defs>
+    <radialGradient id="core" cx=".34" cy=".25" r=".8">
+      <stop stop-color="#fff"/><stop offset=".45" stop-color="#f5eee9"/>
+      <stop offset=".75" stop-color="#ebc9b7"/><stop offset="1" stop-color="#a39da4"/>
+    </radialGradient>
+    <linearGradient id="shell" x2=".9" y2="1">
+      <stop stop-color="#858b95"/><stop offset=".36" stop-color="#cbd6e5"/>
+      <stop offset=".62" stop-color="#f5f5f3"/><stop offset="1" stop-color="#9da2aa"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-15 32 32)">
+    <circle cx="33" cy="21" r="12" fill="url(#core)" stroke="#817c82" stroke-width="2"/>
+    <path d="M5 25C13 38 23 44 34 44c12 0 20-7 25-18-1 20-12 31-27 31C17 57 6 46 5 25Z"
+      fill="url(#shell)" stroke="#777e87" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+</svg>

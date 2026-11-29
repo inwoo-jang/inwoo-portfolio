@@ -1,0 +1,7 @@
+MaruBuri (마루 부리) by NAVER.
+License: SIL Open Font License 1.1, as stated by NAVER:
+https://help.naver.com/service/30016/contents/18088?osType=PC&lang=ko
+Original files: https://hangeul.naver.com/fonts/search?f=maru
+These review subsets were made from the npm repackage @kfonts/maruburi@0.1.0,
+whose embedded license fields are empty. Replace them with subsets of the
+original NAVER files before any public release.

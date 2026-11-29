@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="symbol-title">
+  <title id="symbol-title">Pearl Orbit</title>
+  <defs>
+    <radialGradient id="pearl" cx="30%" cy="22%" r="85%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".38" stop-color="#f6f6f4"/>
+      <stop offset=".67" stop-color="#d6d8db"/>
+      <stop offset=".86" stop-color="#9ba0a8"/>
+      <stop offset="1" stop-color="#737985"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2=".86" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#747b86"/>
+      <stop offset=".24" stop-color="#e5e7eb"/>
+      <stop offset=".46" stop-color="#a6abb4"/>
+      <stop offset=".68" stop-color="#f7f8f9"/>
+      <stop offset="1" stop-color="#858c98"/>
+    </linearGradient>
+    <style>
+      .edge { stroke: #626974; }
+      .rim { stroke: #888e98; }
+      @media (prefers-color-scheme:dark) {
+        .edge { stroke: #c4c8d0; }
+        .rim { stroke: #d6d8dd; }
+      }
+    </style>
+  </defs>
+  <g transform="rotate(-25 32 32.5)" fill="none">
+    <ellipse class="edge" cx="32" cy="32.5" rx="29.5" ry="8.5" stroke-width="3.6"/>
+    <ellipse cx="32" cy="32.5" rx="29.5" ry="8.5" stroke="url(#ring)" stroke-width="1.75"/>
+  </g>
+  <circle class="rim" cx="32" cy="31" r="17.9" fill="url(#pearl)" stroke-width="1.15"/>
+  <g transform="rotate(-25 32 32.5)" fill="none" stroke-linecap="round">
+    <path class="edge" d="M2.5 32.5a29.5 8.5 0 0 0 59 0" stroke-width="3.6"/>
+    <path d="M2.5 32.5a29.5 8.5 0 0 0 59 0" stroke="url(#ring)" stroke-width="1.75"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Pearl J</title>
+  <defs>
+    <linearGradient id="metal" x1=".1" y1="1" x2=".95" y2="0">
+      <stop stop-color="#77808d"/><stop offset=".32" stop-color="#8994a3"/>
+      <stop offset=".56" stop-color="#cbd6e5"/><stop offset=".79" stop-color="#7e8998"/>
+      <stop offset="1" stop-color="#aeb9c8"/>
+    </linearGradient>
+    <radialGradient id="bead" cx=".3" cy=".24" r=".85">
+      <stop stop-color="#fff"/><stop offset=".54" stop-color="#f1e5db"/><stop offset="1" stop-color="#c2a99f"/>
+    </radialGradient>
+  </defs>
+  <path d="M29 7h26v3c-6 .4-8 1.5-8 6v20c0 14-8 22-21 22-8 0-14-4-16-11l5-3c2 6 6 9 11 9 7 0 10-6 10-16V16c0-4.5-2-5.6-7-6Z"
+    fill="url(#metal)"/>
+  <circle cx="14" cy="43" r="6.3" fill="url(#bead)"/>
+</svg>

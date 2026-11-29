@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="399" height="108" viewBox="0 0 399 108" role="img" aria-label="애드체키"><title>애드체키</title><defs>
+<linearGradient id="rise" x1="13" y1="89" x2="65" y2="10" gradientUnits="userSpaceOnUse"><stop stop-color="#4B28FF"/><stop offset=".48" stop-color="#4543FF"/><stop offset="1" stop-color="#2678FF"/></linearGradient>
+<linearGradient id="fold" x1="57" y1="16" x2="76" y2="68" gradientUnits="userSpaceOnUse"><stop stop-color="#1475F6"/><stop offset="1" stop-color="#003EC8"/></linearGradient>
+<linearGradient id="check" x1="68" y1="82" x2="110" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#1597E9"/><stop offset=".5" stop-color="#20D6DC"/><stop offset="1" stop-color="#62F2DB"/></linearGradient>
+<linearGradient id="dot" x1="115" y1="73" x2="96" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#287AFF"/><stop offset="1" stop-color="#4B28FF"/></linearGradient>
+</defs><g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M57 17 77 58" stroke="url(#fold)" stroke-width="29"/>
+<path d="M17 86 57 17" stroke="url(#rise)" stroke-width="29"/>
+<path d="M62 61 71 74Q73 78 77 72L108 33" stroke="url(#check)" stroke-width="27"/>
+</g>
+<circle cx="106" cy="89" r="13" fill="url(#dot)"/>
+</g><g fill="#0B1220" transform="translate(151 79) scale(0.03466797 -0.03466797)"><path d="M466 1506C226 1506 70 1256 70 848C70 438 226 186 466 186C708 186 866 438 868 848C866 1256 708 1506 466 1506ZM466 1266C570 1266 632 1126 632 848C632 568 570 430 466 432C364 430 304 568 306 848C304 1126 364 1266 466 1266ZM1632 1636H1388V942H1224V1610H982V-100H1224V734H1388V-184H1632Z M3308 794H2272V1278H3294V1484H2020V590H3308ZM3490 248H1824V38H3490Z M4162 1082V1124H4448V1328H4160V1574H3922V1328H3628V1124H3922V1082C3920 800 3822 504 3560 352L3706 160C3871 256 3980 420 4044 614C4107 436 4216 288 4380 204L4520 390C4262 530 4162 806 4162 1082ZM5168 1636H4926V-184H5168ZM4796 1606H4556V946H4342V738H4556V-100H4796Z M6358 1462H5488V1258H6104C6096 1172 6082 1090 6060 1014L5394 974L5426 758L5978 808C5869 602 5681 432 5380 284L5514 88C6202 426 6356 902 6358 1462ZM6894 1636H6636V-184H6894Z"/></g></svg>

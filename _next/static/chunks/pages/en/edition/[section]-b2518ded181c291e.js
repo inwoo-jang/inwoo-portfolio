@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[234],{3263:(_,e,n)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/en/edition/[section]",function(){return n(5487)}])},5487:(_,e,n)=>{"use strict";n.r(e),n.d(e,{__N_SSG:()=>s,default:()=>u.default});var u=n(4556),s=!0}},_=>{_.O(0,[948,607,47,345,328,636,593,792],()=>_(_.s=3263)),_N_E=_.O()}]);
