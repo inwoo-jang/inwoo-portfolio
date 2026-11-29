@@ -15,3 +15,15 @@
 @font-face{font-family:'Study Orbit';src:url('./orbit.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Study Song Myung';src:url('./songmyung.woff2') format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Study Myeongjo';src:url('./myeongjo.woff2') format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:'Study Fraunces';src:url('./fraunces.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Study Newsreader';src:url('./newsreader.woff2') format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Study Geist';src:url('./geist.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Study Geist Mono';src:url('./geist-mono.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Study Plex KR';src:url('./plexkr-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Study Plex KR';src:url('./plexkr-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Study Plex KR';src:url('./plexkr-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Study Geist Mono Digits';src:url('./geist-mono.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0025,U+002B-002F,U+0030-003A,U+2013,U+2192}
+
+/* Fixed faces for the bilingual sculpture labels. */
+@font-face{font-family:'Garden Label Maru';src:url('./maru-300.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Garden Label Baskervville';src:url('./baskervville.woff2') format('woff2');font-weight:400;font-display:swap}
