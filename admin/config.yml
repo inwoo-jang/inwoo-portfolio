@@ -123,6 +123,8 @@ collections:
             multiple: true
             required: false
             options:
+              - label: AI를 잘 쓰는 사람은 프롬프트가 아니라 작업을 설계한다 (2026-12-01)
+                value: ai-workflow-design
               - label: AI로 한 시간 걸리던 일을 30분에 끝내면, 회사는 얼마를 아낄까? (2026-11-25)
                 value: ai-time-and-cost
               - label: AI 서비스의 UX는 기존 SaaS와 무엇이 달라져야 할까? (2026-11-21)
