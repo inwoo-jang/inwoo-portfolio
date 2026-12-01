@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Inwoo Jang · Dev Notes</title>
+    <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/journal/</link>
+    <description>Notes on what I got stuck on, what I learned by trying, and what to check again.</description>
+    <language>en</language>
+    <atom:link href="https://inwoo-jang.github.io/inwoo-portfolio/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Tue, 24 Nov 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>If AI cuts an hour of work to 30 minutes, how much does the company save?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-time-and-cost/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-time-and-cost/</guid>
+      <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Where does the half hour saved with AI go? I look at overtime in customer support and the time I spent fixing an AI-generated code change.</description>
+      <category>Time saved</category>
+      <category>AI costs</category>
+    </item>
+    <item>
+      <title>What changes when you add AI to a SaaS workflow?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-service-ux/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-service-ux/</guid>
+      <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
+      <description>A support agent can get a draft in seconds and still spend longer checking the answer. Using a cancellation request and findings from human–computer interaction research, I look at when AI helps, what users need to know before it acts, and how they can check, correct or undo the result.</description>
+      <category>AI UX</category>
+      <category>Human-AI Interaction</category>
+      <category>User control</category>
+      <category>Verification UX</category>
+    </item>
+    <item>
+      <title>Why do AI-generated writing and interfaces look so similar?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-output-quality/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-output-quality/</guid>
+      <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
+      <description>When the brief leaves out what I observed and why I chose one approach over another, the model fills the gap with familiar patterns. I look at how to give it concrete editorial and design criteria, then check whether my choices survive the revision.</description>
+      <category>AI Writing</category>
+      <category>Frontend Design</category>
+      <category>Context Engineering</category>
+      <category>LLM-as-a-Judge</category>
+      <category>Quality review</category>
+    </item>
+    <item>
+      <title>What makes a good requirement when AI writes the code?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-requirements-definition/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-requirements-definition/</guid>
+      <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
+      <description>The faster a tool can implement an idea, the more it matters that we agree on what to build and how to recognize a wrong result. I separate the user’s problem, the rules the system must enforce, the decisions still open and the outcomes we can test.</description>
+      <category>Requirements</category>
+      <category>Spec-Driven Development</category>
+      <category>Acceptance criteria</category>
+      <category>BDD</category>
+      <category>AI Coding</category>
+    </item>
+    <item>
+      <title>What does it take to move financial AI from a pilot into production?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-finance-ax-production-operations/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-finance-ax-production-operations/</guid>
+      <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
+      <description>A working pilot leaves several questions open. Which tasks are ready for release? Who maintains the evaluation set? What happens to customers if a model changes or a service fails? I use public examples from banks and securities firms to examine release, monitoring, continuity and correction.</description>
+      <category>AI in finance</category>
+      <category>AI operations</category>
+      <category>AgentOps</category>
+      <category>Evaluation</category>
+      <category>Change management</category>
+      <category>Operational resilience</category>
+    </item>
+    <item>
+      <title>How should financial AI connect to existing banking systems?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-finance-ax-system-integration/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-finance-ax-system-integration/</guid>
+      <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
+      <description>A document can explain a rule, but a current balance comes from an authorized business API. I trace how core banking systems, analytical stores, document search and model gateways fit together while the existing transaction process retains control of changes.</description>
+      <category>AI in finance</category>
+      <category>Systems integration</category>
+      <category>AI Gateway</category>
+      <category>MCP</category>
+      <category>RAG</category>
+      <category>Data permissions</category>
+    </item>
+    <item>
+      <title>Which financial decisions and actions can AI take?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-finance-ax-decision-execution/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-finance-ax-decision-execution/</guid>
+      <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
+      <description>An assistant that answers a question well still needs separate authorization to execute a transaction. Drawing on financial institutions, regulatory material and research, I examine where retrieval ends, who owns a decision and how to approve, evaluate or recover an action.</description>
+      <category>AI in finance</category>
+      <category>AI governance</category>
+      <category>Execution permissions</category>
+      <category>Agent Evaluation</category>
+    </item>
+    <item>
+      <title>What changes when an AI agent acts in the physical world?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-physical-ai-01/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-physical-ai-01/</guid>
+      <pubDate>Wed, 11 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Building software agents taught me patterns I can reuse in robotics. But before a chosen action can succeed in the physical world, observations, coordinates, timing, controls and hardware all have to agree.</description>
+      <category>Physical AI</category>
+      <category>AI Agent</category>
+      <category>Robotics</category>
+      <category>VLA</category>
+      <category>World Model</category>
+      <category>ROS 2</category>
+      <category>Architecture</category>
+    </item>
+    <item>
+      <title>What Should Change When AX Moves Across Industries?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ax-domain-design-criteria/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ax-domain-design-criteria/</guid>
+      <pubDate>Wed, 11 Nov 2026 15:00:00 GMT</pubDate>
+      <description>What changes across industries isn't the model. It's what breaks when things fail, which rules apply, and whether the result can be undone. That's why the same summarization, search, or execution task calls for different AI permissions and verification in each industry.</description>
+      <category>AX</category>
+      <category>AI governance</category>
+      <category>Risk management</category>
+      <category>Workflow design</category>
+    </item>
+    <item>
+      <title>How should we choose a technology stack for AI search and RAG?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-rag-stack-selection/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-rag-stack-selection/</guid>
+      <pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Choosing an AI search and RAG stack starts with identifying whether failures occur in candidate retrieval, ranking, or evidence lookup. This note distinguishes the roles and requirements of keyword and vector search, reranking, and SQL and graph queries, and sets out criteria for comparing accuracy and operating costs.</description>
+      <category>RAG</category>
+      <category>Search</category>
+      <category>Reranking</category>
+      <category>Ontology</category>
+      <category>Knowledge Graph</category>
+      <category>GraphRAG</category>
+    </item>
+    <item>
+      <title>As AI writes code faster, what needs to change in software development?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-coding-delivery/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-coding-delivery/</guid>
+      <pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Faster AI code generation does not speed up delivery to users when review, CI, merging, and deployment are backed up. Identify where delays occur, and track time to deployment, errors, and rework alongside code output. Drawing on company examples, this note covers development bottlenecks, responsibility for verification, and how to measure productivity.</description>
+      <category>AI Coding</category>
+      <category>Developer Productivity</category>
+      <category>CI/CD</category>
+      <category>Code Review</category>
+      <category>Technical Debt</category>
+    </item>
+    <item>
+      <title>How can AI help clean up code?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-technical-debt/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-technical-debt/</guid>
+      <pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
+      <description>A lack of recorded calls is not enough reason to delete code. Even when AI identifies cleanup candidates, their original purpose, production usage history, and dependencies on other features still need to be checked. Drawing on a Codex case study, this note covers investigating unused code, completed experiments, and slow CI jobs, making changes in small PRs, and verifying their impact.</description>
+      <category>Technical Debt</category>
+      <category>Codex</category>
+      <category>Feature Flag</category>
+      <category>CI</category>
+    </item>
+    <item>
+      <title>How should a service behave while users wait for an AI answer?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-waiting-ux/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-waiting-ux/</guid>
+      <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
+      <description>The design should define whether users can do other things while waiting for an AI response and how they can check progress and results. Leaving a screen and canceling a task should be treated separately, with clear limits on what can be retried after a failure. This note covers synchronous and asynchronous processing, streaming, queues, and how response patterns and available user actions should fit the task and its state.</description>
+      <category>Async</category>
+      <category>Queue</category>
+      <category>Streaming</category>
+      <category>UX</category>
+    </item>
+    <item>
+      <title>As AI agents multiply, what should a company manage?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-governance/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-governance/</guid>
+      <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Creating more agents does not by itself make an AI transformation successful. Organizations need to know what each agent does, who manages it, what permissions it has, and whether it delivers results. Drawing on Gartner forecasts and examples from SKT, IBM, and Cisco, this note covers management across the agent lifecycle and criteria for keeping, improving, or retiring agents.</description>
+      <category>Agent Governance</category>
+      <category>Agent Sprawl</category>
+      <category>Agent Lifecycle</category>
+      <category>AI ROI</category>
+    </item>
+    <item>
+      <title>How autonomous should an agent be?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-autonomy/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-autonomy/</guid>
+      <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
+      <description>An agent's autonomy should depend on its permissions, the impact of its actions, and whether they can be reversed. Rather than requiring approval for every action, distinguish automatic execution, prior approval, and prohibited actions, and let users inspect and stop execution. This note covers placing Human-in-the-loop at points that require human judgment and intervention, and connecting those decisions to the approval experience, error recovery, and operational metrics.</description>
+      <category>AI Agent</category>
+      <category>Autonomy</category>
+      <category>Human-in-the-loop</category>
+      <category>UX</category>
+    </item>
+    <item>
+      <title>How should you design KPIs for an AI agent?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-kpi/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-kpi/</guid>
+      <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
+      <description>An agent that works accurately is not necessarily one that improves the work itself. First define the task and what counts as success, then consider review and rework time, costs, and permission compliance alongside completion rate. This note covers choosing metrics in the order of goals → success criteria → KPIs → measurement and validation → improvement.</description>
+      <category>Agent Evaluation</category>
+      <category>Product KPI</category>
+      <category>Business Impact</category>
+    </item>
+    <item>
+      <title>Comparing IDEs | VS Code · Kiro · Cursor</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-dev-tools-compare/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-dev-tools-compare/</guid>
+      <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
+      <description>VS Code is mix-and-match, Kiro is spec-driven, Cursor is agent-driven. A comparison of how each handles AI coding, project rules, and planning and verifying work, based on official docs.</description>
+      <category>VS Code</category>
+      <category>Kiro</category>
+      <category>Cursor</category>
+      <category>AI Coding</category>
+    </item>
+    <item>
+      <title>How can an AI agent's work continue across devices?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-cross-device-agents/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-cross-device-agents/</guid>
+      <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
+      <description>Continuing work across devices requires managing progress and the execution environment alongside conversation history. Devices should share the same task state, while defining what users can inspect and control on each device. Drawing on Copilot examples, this note covers resuming tasks, approvals and permissions, device-specific UX, and considerations when measuring usage.</description>
+      <category>Cloud Agent</category>
+      <category>Session Persistence</category>
+      <category>Context Management</category>
+      <category>Cross-Device UX</category>
+      <category>Agent Analytics</category>
+    </item>
+    <item>
+      <title>Character count couldn't evaluate a report | splitting checks between code and an LLM judge</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-eval/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-eval/</guid>
+      <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Code can check formatting and required fields, but whether the content matches its evidence needs a separate evaluation. LLM Judge verdicts can vary, so automated evaluation alone cannot establish quality. This note covers the roles of code checks and LLM evaluation, when human review is needed, and what information reviewers need.</description>
+      <category>AI Agent</category>
+      <category>Evaluation</category>
+      <category>LLM Judge</category>
+      <category>LangGraph</category>
+    </item>
+    <item>
+      <title>How do you put together a tech stack for a service?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-tech-stack-choice/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-tech-stack-choice/</guid>
+      <pubDate>Sat, 24 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Choosing a tech stack means deciding on an appropriate level of complexity based on service requirements, team capabilities, and development and operating costs, rather than seeking the best technology in isolation. This note covers the requirements and constraints a PM can provide, six criteria for choosing technology, how to judge overengineering, MSA, and new tech, and ADRs for recording why you chose what you did.</description>
+      <category>Architecture</category>
+      <category>Tech Stack</category>
+      <category>Overengineering</category>
+      <category>MSA</category>
+      <category>ADR</category>
+    </item>
+    <item>
+      <title>When an AI answer is wrong, how do you find where it failed?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-failure-tracing/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-failure-tracing/</guid>
+      <pubDate>Thu, 22 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Knowing that the final answer is wrong does not tell you what to fix. Step-by-step execution records (Tracing) help narrow down the cause by showing retrieval results, information passed to the model, tool calls, and final output. This note covers checking improvements and regressions against the same evaluation cases after a change, and deciding what to log.</description>
+      <category>AI Observability</category>
+      <category>Tracing</category>
+      <category>Root Cause Analysis</category>
+      <category>LangSmith</category>
+    </item>
+    <item>
+      <title>How does MCP change API design?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-mcp-api-design/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-mcp-api-design/</guid>
+      <pubDate>Wed, 14 Oct 2026 15:00:00 GMT</pubDate>
+      <description>MCP gives AI applications a common way to discover and call capabilities that already exist. I follow an order lookup from a web API to an MCP tool to see when a direct integration is enough and when a shared protocol pays off.</description>
+      <category>MCP</category>
+      <category>API Design</category>
+      <category>Tool Calling</category>
+      <category>OpenAPI</category>
+      <category>Architecture</category>
+    </item>
+    <item>
+      <title>Why build it as an AI agent? can you decide the next step in advance</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-ai-agent/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-ai-agent/</guid>
+      <pubDate>Tue, 06 Oct 2026 15:00:00 GMT</pubDate>
+      <description>Calling an LLM multiple times or using tools does not by itself mean an agent is needed. First identify whether the model needs to choose its next action based on intermediate results. If an agent is used, define what it can choose, its execution limits, and when it must stop, then compare whether it actually produces better results than a fixed workflow.</description>
+      <category>AI product planning</category>
+      <category>AI Agent</category>
+      <category>Workflow</category>
+      <category>Execution scope</category>
+    </item>
+    <item>
+      <title>When do you need RAG, and when does it make things worse?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-when-rag/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-when-rag/</guid>
+      <pubDate>Sun, 27 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Adding retrieval does not guarantee accurate answers. Depending on the amount and type of information needed, compare it with passing entire documents to the model or querying an API or database. When using RAG, check whether retrieval loses important conditions and whether the evidence applies to the actual question, then evaluate answer quality alongside operating costs.</description>
+      <category>RAG</category>
+      <category>Long Context</category>
+      <category>Architecture</category>
+      <category>Retrieval</category>
+      <category>AI Service Planning</category>
+    </item>
+    <item>
+      <title>How much can we trust the patterns AI finds in data?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-data-patterns/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-ai-data-patterns/</guid>
+      <pubDate>Thu, 24 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Before using a pattern found by AI to make a business decision, define what that pattern is meant to help decide. Check whether it holds under different aggregation choices, recurs in other periods, and reflects the phenomenon the data is supposed to measure. Using a customer-support example, this note distinguishes the evidence needed for observations, predictions, and staffing decisions.</description>
+      <category>Exploratory Data Analysis</category>
+      <category>Hypothesis Testing</category>
+      <category>Generalization</category>
+      <category>LLM</category>
+    </item>
+    <item>
+      <title>No evidence, no answer | citation checks for RAG</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-rag-citation-rules/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-rag-citation-rules/</guid>
+      <pubDate>Mon, 21 Sep 2026 15:00:00 GMT</pubDate>
+      <description>When retrieval finds no supporting evidence, answer generation can be stopped, and code can filter out citations that are not on the allowed list. But a citation existing is different from its source supporting the claim. This note covers responses when evidence is missing, citation validation rules, and what code can and cannot verify.</description>
+      <category>RAG</category>
+      <category>Citation</category>
+      <category>AI Agent</category>
+      <category>LangGraph</category>
+    </item>
+    <item>
+      <title>Can you stop prompt injection just by fixing the prompt?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-prompt-injection/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-prompt-injection/</guid>
+      <pubDate>Mon, 14 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Instructions embedded in external documents or tool responses can change an AI's behavior. Prompts should distinguish instructions from reference material, while code must enforce permissions for data access and tool execution. Tests should distinguish attempted actions, blocked actions, and actual execution, and also check that legitimate tasks are not being blocked.</description>
+      <category>Prompt Injection</category>
+      <category>AI Security</category>
+      <category>Trust Boundary</category>
+      <category>Guardrails</category>
+      <category>Tool Calling</category>
+    </item>
+    <item>
+      <title>What should an AI agent remember, and when should it forget?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-memory/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-memory/</guid>
+      <pubDate>Fri, 11 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Not holding on to incorrect information matters as much as remembering well. Store information worth using again, and update or stop using information that has become outdated or changed. The design should let users edit and delete memories, and include a way to verify that superseded or deleted information is not reused in later answers.</description>
+      <category>AI Agent</category>
+      <category>Agent Memory</category>
+      <category>Memory Lifecycle</category>
+      <category>Context Engineering</category>
+      <category>Data Governance</category>
+    </item>
+    <item>
+      <title>Is multi-agent really better than single-agent?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-multi-agent-vs-single/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-multi-agent-vs-single/</guid>
+      <pubDate>Fri, 11 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Splitting work across multiple agents allows them to take on different roles, but also adds calls, information handoffs, and result integration. First identify what a single agent cannot resolve, then compare whether dividing roles solves that problem. The comparison should cover completion rate, response time, cost per successfully completed task, and operational burden.</description>
+      <category>AI Architecture</category>
+      <category>Agent Orchestration</category>
+      <category>Multi-Agent</category>
+      <category>Cost Optimization</category>
+    </item>
+    <item>
+      <title>Where should approval go? a LangChain HITL exercise</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-hitl/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-hitl/</guid>
+      <pubDate>Thu, 10 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Asking users to approve something they have already selected makes them decide twice. Approval should be placed where it is needed, based on an action's impact and reversibility, and users should understand what they are authorizing. This note covers implementing approval, rejection, and resumption with LangChain HITL, along with the errors encountered and how they were resolved.</description>
+      <category>AI Agent</category>
+      <category>HITL</category>
+      <category>LangChain</category>
+      <category>create_agent</category>
+    </item>
+    <item>
+      <title>Where should an agent be stopped? guardrails on input, call counts, and output</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-guardrails/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-agent-guardrails/</guid>
+      <pubDate>Thu, 10 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Disallowed actions should be blocked before execution, and further execution should be limited once a call budget is reached. Depending on the situation, the agent may need to stop entirely, block a specific action, or wait for approval. It should also determine whether it can answer using information already verified. This note covers input checks, call limits, and output checks with LangChain middleware, along with issues found during implementation.</description>
+      <category>AI Agent</category>
+      <category>Guardrails</category>
+      <category>LangChain</category>
+      <category>Middleware</category>
+    </item>
+    <item>
+      <title>How should you choose an LLM? balancing performance, reasoning, and cost</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-model-selection/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-model-selection/</guid>
+      <pubDate>Fri, 04 Sep 2026 15:00:00 GMT</pubDate>
+      <description>Before choosing a model, I need to define the answer quality required, acceptable costs and response times, and the consequences of errors. I think models and reasoning settings should be compared on the same tasks, with retries and human review included in the cost of getting a usable result.</description>
+      <category>LLM</category>
+      <category>Model Selection</category>
+      <category>Reasoning</category>
+      <category>Inference Cost</category>
+      <category>AI Service Planning</category>
+    </item>
+    <item>
+      <title>With DL and LLMs available, why choose traditional ML?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-ml-model/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-ml-model/</guid>
+      <pubDate>Wed, 02 Sep 2026 15:00:00 GMT</pubDate>
+      <description>For predictions based on numerical and categorical business data, traditional ML is a useful starting point for comparison. But having little data or tabular inputs is no reason to rule out deep learning or LLMs. I think we need to check how much they improve actual business outcomes and whether that improvement justifies the additional development and operating costs.</description>
+      <category>Machine Learning</category>
+      <category>Deep Learning</category>
+      <category>LLM</category>
+      <category>GBDT</category>
+      <category>Model Selection</category>
+      <category>Research</category>
+    </item>
+    <item>
+      <title>Why use an sLLM? not because it's small, but because it fits the requirements</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-sllm/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-sllm/</guid>
+      <pubDate>Sun, 30 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Before choosing an sLLM, I need to check whether it can deliver the quality the task requires. Even a small model can cost more overall if it creates extra review and rework. I think the decision should be based on quality and response time measured with real task inputs, along with costs that include operation and human review.</description>
+      <category>AI product planning</category>
+      <category>sLLM</category>
+      <category>Language model</category>
+      <category>Operating cost</category>
+    </item>
+    <item>
+      <title>Why is data preprocessing needed, and how far should it go?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-data-preprocessing/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-data-preprocessing/</guid>
+      <pubDate>Sat, 29 Aug 2026 15:00:00 GMT</pubDate>
+      <description>The amount of preprocessing needed depends on the condition of the data and its intended use. Filling missing values or splitting documents should preserve the original meaning and the information needed to make decisions. I think it is important to compare results before and after processing to check whether retrieval and answers actually improve.</description>
+      <category>Data Preprocessing</category>
+      <category>OCR</category>
+      <category>Chunking</category>
+      <category>RAG</category>
+    </item>
+    <item>
+      <title>Does Claude Code use my personal settings when called from an app?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-claude-cli-in-app/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-claude-cli-in-app/</guid>
+      <pubDate>Thu, 27 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Calling a CLI locally can bring personal settings and instructions into the session. I looked into how to exclude settings, disable tools, and stream the response to the screen as it is generated.</description>
+      <category>Claude Code</category>
+      <category>Codex</category>
+      <category>CLI</category>
+      <category>Streaming</category>
+      <category>Python</category>
+    </item>
+    <item>
+      <title>Why is Python so common in AI development?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-python-ai/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-why-python-ai/</guid>
+      <pubDate>Fri, 21 Aug 2026 15:00:00 GMT</pubDate>
+      <description>Python is widely used because of its rich ecosystem for data processing, model training and experimentation. When connecting an LLM API to an existing service, Java and Spring AI are also options; the choice should account for reuse of existing business logic, team expertise and additional operational overhead.</description>
+      <category>Python</category>
+      <category>Java</category>
+      <category>Spring AI</category>
+      <category>Spring Boot</category>
+      <category>FastAPI</category>
+      <category>AI Architecture</category>
+    </item>
+    <item>
+      <title>What should an AI agent be given, when, and how much?</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-context-engineering/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-context-engineering/</guid>
+      <pubDate>Thu, 30 Jul 2026 15:00:00 GMT</pubDate>
+      <description>Planning an AI agent involves not just its prompt, but what information it needs, when and how much to provide, how long to retain it and what to discard. Deciding what to discard starts with setting criteria for what is worth remembering.</description>
+      <category>Context Engineering</category>
+      <category>Prompt Engineering</category>
+      <category>RAG</category>
+      <category>Agent Memory</category>
+      <category>AI Agent</category>
+    </item>
+    <item>
+      <title>10 prompt techniques | which one to reach for, and when</title>
+      <link>https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-prompt-techniques/</link>
+      <guid isPermaLink="true">https://inwoo-jang.github.io/inwoo-portfolio/en/edition/read/note-prompt-techniques/</guid>
+      <pubDate>Tue, 14 Jul 2026 15:00:00 GMT</pubDate>
+      <description>I think the desired result should guide the choice of prompt technique. I structure the request with RICE, use examples when the output format matters, and Step-back when the premise needs checking.</description>
+      <category>Prompt Engineering</category>
+      <category>RICE</category>
+      <category>CoT</category>
+      <category>Few-shot</category>
+    </item>
+  </channel>
+</rss>

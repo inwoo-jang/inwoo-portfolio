@@ -1,0 +1,321 @@
+# 자동 생성: scripts/notes-build.mjs (직접 고치지 마세요)
+backend:
+  name: github
+  repo: inwoo-jang/inwoo-portfolio-v2
+  branch: main
+media_folder: public/media/notes
+public_folder: /media/notes
+site_url: https://inwoo-jang.github.io/inwoo-portfolio/
+collections:
+  - name: notes-ko
+    label: Dev Notes (한국어)
+    label_singular: 글
+    folder: src/content/notes/ko
+    extension: md
+    format: yaml-frontmatter
+    slug:
+      editable: true
+      hint: "주소에 쓰일 영문 이름 (예: agent-eval). 영어판은 같은 이름으로 만듭니다."
+      pattern:
+        - ^[a-z0-9]+(-[a-z0-9]+)*$
+        - 영문 소문자·숫자·하이픈만 씁니다
+    fields:
+      - name: title
+        label: 제목
+        widget: string
+      - name: date
+        label: 날짜
+        widget: datetime
+        type: date
+      - name: summary
+        label: 요약 (목록·공유 미리보기·RSS)
+        widget: text
+      - name: category
+        label: 대표 카테고리
+        widget: select
+        options:
+          - label: 기획
+            value: planning
+          - label: AI·에이전트
+            value: ai
+          - label: 데이터·ML
+            value: data
+          - label: 서비스 개발
+            value: dev
+          - label: 인프라·개발
+            value: infra
+          - label: 테스트·운영
+            value: ops
+          - label: AX
+            value: ax
+          - label: 신기술·트렌드
+            value: emerging
+      - name: categories
+        label: 추가 카테고리
+        widget: select
+        multiple: true
+        required: false
+        options:
+          - label: 기획
+            value: planning
+          - label: AI·에이전트
+            value: ai
+          - label: 데이터·ML
+            value: data
+          - label: 서비스 개발
+            value: dev
+          - label: 인프라·개발
+            value: infra
+          - label: 테스트·운영
+            value: ops
+          - label: AX
+            value: ax
+          - label: 신기술·트렌드
+            value: emerging
+      - name: tags
+        label: 태그
+        widget: list
+        required: false
+      - name: related
+        label: 같이 볼 글
+        widget: select
+        multiple: true
+        required: false
+        options:
+          - label: AI로 한 시간 걸리던 일을 30분에 끝내면, 회사는 얼마를 아낄까? (2026-11-25)
+            value: ai-time-and-cost
+          - label: AI 서비스의 UX는 기존 SaaS와 무엇이 달라져야 할까? (2026-11-21)
+            value: ai-service-ux
+          - label: AI로 만든 글과 화면은 왜 비슷해 보일까? (2026-11-21)
+            value: ai-output-quality
+          - label: AI가 코드를 만드는 시대에 좋은 요구사항 정의란? (2026-11-20)
+            value: ai-requirements-definition
+          - label: 금융 AI는 어떻게 PoC를 넘어 운영 서비스가 될까? (2026-11-16)
+            value: finance-ax-production-operations
+          - label: 금융 AI는 기존 시스템과 어떻게 연결해야 할까? (2026-11-16)
+            value: finance-ax-system-integration
+          - label: 금융 AX에서 AI는 어디까지 판단하고 실행할 수 있을까? (2026-11-16)
+            value: finance-ax-decision-execution
+          - label: AI Agent에서 Physical AI로, 무엇이 달라지는가? (2026-11-12)
+            value: physical-ai-01
+          - label: AX는 산업마다 무엇이 달라져야 할까? (2026-11-12)
+            value: ax-domain-design-criteria
+          - label: AI 검색·RAG 기술 스택은 어떻게 고를까? (2026-11-11)
+            value: rag-stack-selection
+          - label: AI가 코드를 더 빨리 만들수록, 개발 시스템은 무엇이 달라져야 할까? (2026-11-11)
+            value: ai-coding-delivery
+          - label: AI를 활용한 코드 정리는 어떻게 할까? (2026-11-11)
+            value: ai-technical-debt
+          - label: AI 답변을 기다리는 동안 서비스는 어떻게 동작해야 할까? (2026-11-10)
+            value: ai-waiting-ux
+          - label: AI 에이전트가 늘어날수록, 기업은 무엇을 관리해야 하는가? (2026-11-10)
+            value: agent-governance
+          - label: 에이전트는 얼마나 자율적이어야 하는가? (2026-11-06)
+            value: agent-autonomy
+          - label: AI 에이전트의 KPI는 어떻게 설계해야 하는가? (2026-11-06)
+            value: agent-kpi
+          - label: IDE 툴 비교 | VS Code · Kiro · Cursor (2026-11-06)
+            value: ai-dev-tools-compare
+          - label: AI 에이전트의 작업은 기기가 바뀌어도 어떻게 이어질까? (2026-11-05)
+            value: cross-device-agents
+          - label: 글자 수로는 보고서를 평가할 수 없었다 | 코드 검사와 LLM Judge 나누기 (2026-10-28)
+            value: agent-eval
+          - label: 서비스를 만들 때 기술스택은 어떻게 조합할까? (2026-10-25)
+            value: tech-stack-choice
+          - label: AI의 답변이 틀렸을 때 어디서 실패했는지 어떻게 찾는가? (2026-10-23)
+            value: ai-failure-tracing
+          - label: MCP가 표준이 되면 API 설계는 어떻게 달라지는가? (2026-10-15)
+            value: mcp-api-design
+          - label: 왜 AI 에이전트로 만들까? 다음 행동을 미리 정할 수 있는가 (2026-10-07)
+            value: why-ai-agent
+          - label: RAG는 언제 필요하고, 언제 오히려 독이 되는가? (2026-09-28)
+            value: when-rag
+          - label: AI가 데이터에서 찾은 패턴, 어디까지 믿어도 될까? (2026-09-25)
+            value: ai-data-patterns
+          - label: 근거가 없으면 답하지 않게 하기 | RAG 인용 검증 규칙 (2026-09-22)
+            value: rag-citation-rules
+          - label: Prompt Injection은 프롬프트 수정만으로 막을 수 있는가? (2026-09-15)
+            value: prompt-injection
+          - label: AI Agent는 무엇을 기억하고, 언제 잊어야 하는가? (2026-09-12)
+            value: agent-memory
+          - label: Multi-Agent는 정말 Single-Agent보다 우수한가? (2026-09-12)
+            value: multi-agent-vs-single
+          - label: 승인은 어디에 걸어야 할까? LangChain HITL 실습 (2026-09-11)
+            value: agent-hitl
+          - label: 에이전트를 어디서 멈춰 세울까? 입력·호출 횟수·출력 가드레일 (2026-09-11)
+            value: agent-guardrails
+          - label: LLM 모델은 어떤 기준으로 선택해야 할까? 성능·추론·비용의 균형 (2026-09-05)
+            value: model-selection
+          - label: DL·LLM이 있는데 왜 전통적인 ML을 선택할까? (2026-09-03)
+            value: why-ml-model
+          - label: 왜 sLLM을 사용할까? 작아서가 아니라 조건이 맞아서 (2026-08-31)
+            value: why-sllm
+          - label: 데이터 전처리는 왜 필요하고, 어디까지 해야 할까? (2026-08-30)
+            value: data-preprocessing
+          - label: 앱에서 Claude Code를 호출하면 내 설정도 따라올까? (2026-08-28)
+            value: claude-cli-in-app
+          - label: AI 개발에는 왜 Python을 많이 사용할까? (2026-08-22)
+            value: why-python-ai
+          - label: AI Agent에게 어떤 정보를 언제, 얼마나 제공해야 하는가? (2026-07-31)
+            value: context-engineering
+          - label: 프롬프트 기법 10가지 | 언제 무엇을 꺼내 쓸까 (2026-07-15)
+            value: prompt-techniques
+      - name: body
+        label: 본문 (## 소제목부터)
+        widget: markdown
+  - name: notes-en
+    label: Dev Notes (English)
+    label_singular: Note
+    folder: src/content/notes/en
+    extension: md
+    format: yaml-frontmatter
+    slug:
+      editable: true
+      hint: URL name. Use the same name as the Korean note.
+      pattern:
+        - ^[a-z0-9]+(-[a-z0-9]+)*$
+        - 영문 소문자·숫자·하이픈만 씁니다
+    fields:
+      - name: title
+        label: Title
+        widget: string
+      - name: date
+        label: Date
+        widget: datetime
+        type: date
+      - name: summary
+        label: Summary
+        widget: text
+      - name: category
+        label: Main category
+        widget: select
+        options:
+          - label: Planning
+            value: planning
+          - label: AI & agents
+            value: ai
+          - label: Data & ML
+            value: data
+          - label: Service development
+            value: dev
+          - label: Infra & tooling
+            value: infra
+          - label: Testing & operations
+            value: ops
+          - label: AX
+            value: ax
+          - label: Emerging tech
+            value: emerging
+      - name: categories
+        label: More categories
+        widget: select
+        multiple: true
+        required: false
+        options:
+          - label: Planning
+            value: planning
+          - label: AI & agents
+            value: ai
+          - label: Data & ML
+            value: data
+          - label: Service development
+            value: dev
+          - label: Infra & tooling
+            value: infra
+          - label: Testing & operations
+            value: ops
+          - label: AX
+            value: ax
+          - label: Emerging tech
+            value: emerging
+      - name: tags
+        label: Tags
+        widget: list
+        required: false
+      - name: related
+        label: Related notes
+        widget: select
+        multiple: true
+        required: false
+        options:
+          - label: If AI cuts an hour of work to 30 minutes, how much does the company save? (2026-11-25)
+            value: ai-time-and-cost
+          - label: What changes when you add AI to a SaaS workflow? (2026-11-21)
+            value: ai-service-ux
+          - label: Why do AI-generated writing and interfaces look so similar? (2026-11-21)
+            value: ai-output-quality
+          - label: What makes a good requirement when AI writes the code? (2026-11-20)
+            value: ai-requirements-definition
+          - label: What does it take to move financial AI from a pilot into production? (2026-11-16)
+            value: finance-ax-production-operations
+          - label: How should financial AI connect to existing banking systems? (2026-11-16)
+            value: finance-ax-system-integration
+          - label: Which financial decisions and actions can AI take? (2026-11-16)
+            value: finance-ax-decision-execution
+          - label: What changes when an AI agent acts in the physical world? (2026-11-12)
+            value: physical-ai-01
+          - label: What Should Change When AX Moves Across Industries? (2026-11-12)
+            value: ax-domain-design-criteria
+          - label: How should we choose a technology stack for AI search and RAG? (2026-11-11)
+            value: rag-stack-selection
+          - label: As AI writes code faster, what needs to change in software development? (2026-11-11)
+            value: ai-coding-delivery
+          - label: How can AI help clean up code? (2026-11-11)
+            value: ai-technical-debt
+          - label: How should a service behave while users wait for an AI answer? (2026-11-10)
+            value: ai-waiting-ux
+          - label: As AI agents multiply, what should a company manage? (2026-11-10)
+            value: agent-governance
+          - label: How autonomous should an agent be? (2026-11-06)
+            value: agent-autonomy
+          - label: How should you design KPIs for an AI agent? (2026-11-06)
+            value: agent-kpi
+          - label: Comparing IDEs | VS Code · Kiro · Cursor (2026-11-06)
+            value: ai-dev-tools-compare
+          - label: How can an AI agent's work continue across devices? (2026-11-05)
+            value: cross-device-agents
+          - label: Character count couldn't evaluate a report | splitting checks between code and an LLM judge (2026-10-28)
+            value: agent-eval
+          - label: How do you put together a tech stack for a service? (2026-10-25)
+            value: tech-stack-choice
+          - label: When an AI answer is wrong, how do you find where it failed? (2026-10-23)
+            value: ai-failure-tracing
+          - label: How does MCP change API design? (2026-10-15)
+            value: mcp-api-design
+          - label: Why build it as an AI agent? can you decide the next step in advance (2026-10-07)
+            value: why-ai-agent
+          - label: When do you need RAG, and when does it make things worse? (2026-09-28)
+            value: when-rag
+          - label: How much can we trust the patterns AI finds in data? (2026-09-25)
+            value: ai-data-patterns
+          - label: No evidence, no answer | citation checks for RAG (2026-09-22)
+            value: rag-citation-rules
+          - label: Can you stop prompt injection just by fixing the prompt? (2026-09-15)
+            value: prompt-injection
+          - label: What should an AI agent remember, and when should it forget? (2026-09-12)
+            value: agent-memory
+          - label: Is multi-agent really better than single-agent? (2026-09-12)
+            value: multi-agent-vs-single
+          - label: Where should approval go? a LangChain HITL exercise (2026-09-11)
+            value: agent-hitl
+          - label: Where should an agent be stopped? guardrails on input, call counts, and output (2026-09-11)
+            value: agent-guardrails
+          - label: How should you choose an LLM? balancing performance, reasoning, and cost (2026-09-05)
+            value: model-selection
+          - label: With DL and LLMs available, why choose traditional ML? (2026-09-03)
+            value: why-ml-model
+          - label: Why use an sLLM? not because it's small, but because it fits the requirements (2026-08-31)
+            value: why-sllm
+          - label: Why is data preprocessing needed, and how far should it go? (2026-08-30)
+            value: data-preprocessing
+          - label: Does Claude Code use my personal settings when called from an app? (2026-08-28)
+            value: claude-cli-in-app
+          - label: Why is Python so common in AI development? (2026-08-22)
+            value: why-python-ai
+          - label: What should an AI agent be given, when, and how much? (2026-07-31)
+            value: context-engineering
+          - label: 10 prompt techniques | which one to reach for, and when (2026-07-15)
+            value: prompt-techniques
+      - name: body
+        label: "Body (start headings at ##)"
+        widget: markdown
