@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[763],{7696:(_,n,e)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/edition/read/[slug]",function(){return e(1735)}])}},_=>{_.O(0,[647,372,735,636,593,792],()=>_(_.s=7696)),_N_E=_.O()}]);
