@@ -1,0 +1,242 @@
+[
+ {
+  "slug": "ai-workflow-design",
+  "title": "AI를 잘 쓰는 사람은 프롬프트가 아니라 작업을 설계한다",
+  "date": "2026-12-01",
+  "en": false
+ },
+ {
+  "slug": "ai-time-and-cost",
+  "title": "AI로 한 시간 걸리던 일을 30분에 끝내면, 회사는 얼마를 아낄까?",
+  "date": "2026-11-25",
+  "en": true
+ },
+ {
+  "slug": "ai-service-ux",
+  "title": "AI 서비스의 UX는 기존 SaaS와 무엇이 달라져야 할까?",
+  "date": "2026-11-21",
+  "en": true
+ },
+ {
+  "slug": "ai-output-quality",
+  "title": "AI로 만든 글과 화면은 왜 비슷해 보일까?",
+  "date": "2026-11-21",
+  "en": true
+ },
+ {
+  "slug": "ai-requirements-definition",
+  "title": "AI가 코드를 만드는 시대에 좋은 요구사항 정의란?",
+  "date": "2026-11-20",
+  "en": true
+ },
+ {
+  "slug": "finance-ax-production-operations",
+  "title": "금융 AI는 어떻게 PoC를 넘어 운영 서비스가 될까?",
+  "date": "2026-11-16",
+  "en": true
+ },
+ {
+  "slug": "finance-ax-system-integration",
+  "title": "금융 AI는 기존 시스템과 어떻게 연결해야 할까?",
+  "date": "2026-11-16",
+  "en": true
+ },
+ {
+  "slug": "finance-ax-decision-execution",
+  "title": "금융 AX에서 AI는 어디까지 판단하고 실행할 수 있을까?",
+  "date": "2026-11-16",
+  "en": true
+ },
+ {
+  "slug": "physical-ai-01",
+  "title": "AI Agent에서 Physical AI로, 무엇이 달라지는가?",
+  "date": "2026-11-12",
+  "en": true
+ },
+ {
+  "slug": "ax-domain-design-criteria",
+  "title": "AX는 산업마다 무엇이 달라져야 할까?",
+  "date": "2026-11-12",
+  "en": true
+ },
+ {
+  "slug": "rag-stack-selection",
+  "title": "AI 검색·RAG 기술 스택은 어떻게 고를까?",
+  "date": "2026-11-11",
+  "en": true
+ },
+ {
+  "slug": "ai-coding-delivery",
+  "title": "AI가 코드를 더 빨리 만들수록, 개발 시스템은 무엇이 달라져야 할까?",
+  "date": "2026-11-11",
+  "en": true
+ },
+ {
+  "slug": "ai-technical-debt",
+  "title": "AI를 활용한 코드 정리는 어떻게 할까?",
+  "date": "2026-11-11",
+  "en": true
+ },
+ {
+  "slug": "ai-waiting-ux",
+  "title": "AI 답변을 기다리는 동안 서비스는 어떻게 동작해야 할까?",
+  "date": "2026-11-10",
+  "en": true
+ },
+ {
+  "slug": "agent-governance",
+  "title": "AI 에이전트가 늘어날수록, 기업은 무엇을 관리해야 하는가?",
+  "date": "2026-11-10",
+  "en": true
+ },
+ {
+  "slug": "agent-autonomy",
+  "title": "에이전트는 얼마나 자율적이어야 하는가?",
+  "date": "2026-11-06",
+  "en": true
+ },
+ {
+  "slug": "agent-kpi",
+  "title": "AI 에이전트의 KPI는 어떻게 설계해야 하는가?",
+  "date": "2026-11-06",
+  "en": true
+ },
+ {
+  "slug": "ai-dev-tools-compare",
+  "title": "IDE 툴 비교 | VS Code · Kiro · Cursor",
+  "date": "2026-11-06",
+  "en": true
+ },
+ {
+  "slug": "cross-device-agents",
+  "title": "AI 에이전트의 작업은 기기가 바뀌어도 어떻게 이어질까?",
+  "date": "2026-11-05",
+  "en": true
+ },
+ {
+  "slug": "agent-eval",
+  "title": "글자 수로는 보고서를 평가할 수 없었다 | 코드 검사와 LLM Judge 나누기",
+  "date": "2026-10-28",
+  "en": true
+ },
+ {
+  "slug": "tech-stack-choice",
+  "title": "서비스를 만들 때 기술스택은 어떻게 조합할까?",
+  "date": "2026-10-25",
+  "en": true
+ },
+ {
+  "slug": "ai-failure-tracing",
+  "title": "AI의 답변이 틀렸을 때 어디서 실패했는지 어떻게 찾는가?",
+  "date": "2026-10-23",
+  "en": true
+ },
+ {
+  "slug": "mcp-api-design",
+  "title": "MCP가 표준이 되면 API 설계는 어떻게 달라지는가?",
+  "date": "2026-10-15",
+  "en": true
+ },
+ {
+  "slug": "why-ai-agent",
+  "title": "왜 AI 에이전트로 만들까? 다음 행동을 미리 정할 수 있는가",
+  "date": "2026-10-07",
+  "en": true
+ },
+ {
+  "slug": "when-rag",
+  "title": "RAG는 언제 필요하고, 언제 오히려 독이 되는가?",
+  "date": "2026-09-28",
+  "en": true
+ },
+ {
+  "slug": "ai-data-patterns",
+  "title": "AI가 데이터에서 찾은 패턴, 어디까지 믿어도 될까?",
+  "date": "2026-09-25",
+  "en": true
+ },
+ {
+  "slug": "rag-citation-rules",
+  "title": "근거가 없으면 답하지 않게 하기 | RAG 인용 검증 규칙",
+  "date": "2026-09-22",
+  "en": true
+ },
+ {
+  "slug": "prompt-injection",
+  "title": "Prompt Injection은 프롬프트 수정만으로 막을 수 있는가?",
+  "date": "2026-09-15",
+  "en": true
+ },
+ {
+  "slug": "agent-memory",
+  "title": "AI Agent는 무엇을 기억하고, 언제 잊어야 하는가?",
+  "date": "2026-09-12",
+  "en": true
+ },
+ {
+  "slug": "multi-agent-vs-single",
+  "title": "Multi-Agent는 정말 Single-Agent보다 우수한가?",
+  "date": "2026-09-12",
+  "en": true
+ },
+ {
+  "slug": "agent-hitl",
+  "title": "승인은 어디에 걸어야 할까? LangChain HITL 실습",
+  "date": "2026-09-11",
+  "en": true
+ },
+ {
+  "slug": "agent-guardrails",
+  "title": "에이전트를 어디서 멈춰 세울까? 입력·호출 횟수·출력 가드레일",
+  "date": "2026-09-11",
+  "en": true
+ },
+ {
+  "slug": "model-selection",
+  "title": "LLM 모델은 어떤 기준으로 선택해야 할까? 성능·추론·비용의 균형",
+  "date": "2026-09-05",
+  "en": true
+ },
+ {
+  "slug": "why-ml-model",
+  "title": "DL·LLM이 있는데 왜 전통적인 ML을 선택할까?",
+  "date": "2026-09-03",
+  "en": true
+ },
+ {
+  "slug": "why-sllm",
+  "title": "왜 sLLM을 사용할까? 작아서가 아니라 조건이 맞아서",
+  "date": "2026-08-31",
+  "en": true
+ },
+ {
+  "slug": "data-preprocessing",
+  "title": "데이터 전처리는 왜 필요하고, 어디까지 해야 할까?",
+  "date": "2026-08-30",
+  "en": true
+ },
+ {
+  "slug": "claude-cli-in-app",
+  "title": "앱에서 Claude Code를 호출하면 내 설정도 따라올까?",
+  "date": "2026-08-28",
+  "en": true
+ },
+ {
+  "slug": "why-python-ai",
+  "title": "AI 개발에는 왜 Python을 많이 사용할까?",
+  "date": "2026-08-22",
+  "en": true
+ },
+ {
+  "slug": "context-engineering",
+  "title": "AI Agent에게 어떤 정보를 언제, 얼마나 제공해야 하는가?",
+  "date": "2026-07-31",
+  "en": true
+ },
+ {
+  "slug": "prompt-techniques",
+  "title": "프롬프트 기법 10가지 | 언제 무엇을 꺼내 쓸까",
+  "date": "2026-07-15",
+  "en": true
+ }
+]

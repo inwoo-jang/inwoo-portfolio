@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>조회수 · Dev Notes</title>
+  <style>
+    :root { --bg:#f7f6f3; --paper:#fffefb; --ink:#26282a; --muted:#73777b; --line:#e3e1dc; --accent:#2f5f8a; --bar:#d6e0e9; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#161718; --paper:#1f2022; --ink:#ecebe8; --muted:#a0a3a6; --line:#34363a; --accent:#8db4dc; --bar:#2c3d4f; } }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.6 -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif; }
+    main { max-width:960px; margin:0 auto; padding:40px 16px 80px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:end; gap:12px; margin-bottom:24px; }
+    h1 { font-size:28px; margin:0; letter-spacing:-.01em; }
+    h2 { font-size:15px; margin:36px 0 10px; color:var(--muted); font-weight:600; }
+    .links a { color:var(--accent); text-decoration:none; margin-left:14px; font-size:14px; }
+    .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+    .tile { background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+    .tile b { display:block; font-size:26px; font-variant-numeric:tabular-nums; }
+    .tile span { color:var(--muted); font-size:13px; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:10px; overflow:auto; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { padding:10px 14px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { font-weight:600; color:var(--muted); font-size:13px; white-space:nowrap; }
+    tr:last-child td { border-bottom:0; }
+    td.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    th.num { text-align:right; }
+    td.date { color:var(--muted); white-space:nowrap; }
+    td a { color:var(--ink); text-decoration:none; }
+    td a:hover { text-decoration:underline; }
+    .bar { height:4px; background:var(--bar); border-radius:2px; margin-top:6px; }
+    .sort { display:flex; gap:6px; }
+    .sort button { font:inherit; font-size:13px; border:1px solid var(--line); background:var(--paper); color:var(--ink); border-radius:999px; padding:4px 12px; cursor:pointer; }
+    .sort button[aria-pressed="true"] { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+    .notice { background:var(--paper); border:1px solid var(--line); border-left:3px solid #c9772b; border-radius:10px; padding:14px 16px; margin-bottom:20px; }
+    .muted { color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>조회수</h1>
+      <div class="muted" id="updated">불러오는 중…</div>
+    </div>
+    <nav class="links">
+      <a href="../">글쓰기</a>
+      <a href="https://inwoo.goatcounter.com" target="_blank" rel="noopener">GoatCounter 대시보드</a>
+      <a href="https://analytics.google.com" target="_blank" rel="noopener">GA4</a>
+    </nav>
+  </header>
+
+  <div class="notice" id="notice" hidden></div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <h2>주요 페이지</h2>
+  <div class="card"><table><thead><tr><th>페이지</th><th class="num">조회</th><th class="num">방문자</th></tr></thead><tbody id="pages"></tbody></table></div>
+
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap">
+    <h2>Dev Notes</h2>
+    <div class="sort" role="group" aria-label="정렬">
+      <button type="button" data-sort="views" aria-pressed="true">조회순</button>
+      <button type="button" data-sort="date" aria-pressed="false">최신순</button>
+    </div>
+  </div>
+  <div class="card"><table><thead><tr><th>글</th><th>날짜</th><th class="num">조회</th><th class="num">방문자</th><th class="num">영어판</th></tr></thead><tbody id="notes"></tbody></table></div>
+
+  <p class="muted">GoatCounter 기준(쿠키 없음, 2026.12.01부터 집계). 방문자는 같은 사람이 하루에 여러 번 봐도 한 번으로 셉니다. 유입 경로와 기간별 추이는 GoatCounter 대시보드에서 봅니다.</p>
+</main>
+<script>
+(() => {
+  const SITE = 'https://inwoo.goatcounter.com';
+  const BASE = '/inwoo-portfolio';
+  const pages = [
+    ['홈', BASE + '/'], ['프로필', BASE + '/edition/profile/'], ['프로젝트', BASE + '/edition/work/'],
+    ['일하는 방식', BASE + '/edition/practice/'], ['Dev Notes 목록', BASE + '/edition/journal/'],
+    ['홈 (영어)', BASE + '/en/edition/'],
+  ];
+  const num = v => Number(String(v ?? 0).replace(/[^\d]/g, '')) || 0;
+  const fmt = n => n.toLocaleString('ko-KR');
+  let blocked = false;
+
+  // 아직 조회가 없는 주소는 404, 공개 카운터가 꺼져 있으면 403(브라우저에는 네트워크 오류로 보임)이다.
+  // 전체(TOTAL)를 못 읽으면 설정 문제로 보고, 개별 주소를 못 읽으면 0으로 둔다.
+  async function count(path) {
+    let res;
+    try { res = await fetch(`${SITE}/counter/${encodeURIComponent(path)}.json`); }
+    catch { if (path === 'TOTAL') blocked = true; return { count: 0, unique: 0 }; }
+    if (res.status === 403) { blocked = true; return { count: 0, unique: 0 }; }
+    if (!res.ok) return { count: 0, unique: 0 };
+    const j = await res.json();
+    return { count: num(j.count), unique: num(j.count_unique) };
+  }
+  // 한꺼번에 너무 많이 묻지 않도록 6개씩
+  async function pool(items, fn, size = 6) {
+    const out = new Array(items.length); let i = 0;
+    await Promise.all(Array.from({ length: size }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k]); } }));
+    return out;
+  }
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+
+  let rows = [], sortBy = 'views';
+  function renderNotes() {
+    const list = [...rows].sort((a, b) => sortBy === 'date' ? b.date.localeCompare(a.date) : (b.ko.count + b.enc) - (a.ko.count + a.enc) || b.date.localeCompare(a.date));
+    const max = Math.max(1, ...rows.map(r => r.ko.count));
+    document.getElementById('notes').innerHTML = list.map(r => `<tr>
+      <td><a href="${BASE}/edition/read/note-${esc(r.slug)}/" target="_blank" rel="noopener">${esc(r.title)}</a><div class="bar" style="width:${Math.round(r.ko.count / max * 100)}%"></div></td>
+      <td class="date">${esc(r.date.replaceAll('-', '.'))}</td>
+      <td class="num">${fmt(r.ko.count)}</td><td class="num">${fmt(r.ko.unique)}</td>
+      <td class="num">${r.en ? fmt(r.enc) : '<span class="muted">–</span>'}</td></tr>`).join('');
+  }
+  document.querySelectorAll('.sort button').forEach(b => b.addEventListener('click', () => {
+    sortBy = b.dataset.sort;
+    document.querySelectorAll('.sort button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    renderNotes();
+  }));
+
+  (async () => {
+    try {
+      const notes = await (await fetch('notes.json', { cache: 'no-store' })).json();
+      const [total, ...pageCounts] = await pool(['TOTAL', ...pages.map(p => p[1])], count);
+      const ko = await pool(notes.map(n => `${BASE}/edition/read/note-${n.slug}/`), count);
+      const en = await pool(notes.map(n => n.en ? `${BASE}/en/edition/read/note-${n.slug}/` : null), p => p ? count(p) : { count: 0, unique: 0 });
+      if (blocked) {
+        const box = document.getElementById('notice');
+        box.hidden = false;
+        box.innerHTML = 'GoatCounter에서 공개 카운터가 꺼져 있어 숫자를 가져올 수 없습니다. <a href="https://inwoo.goatcounter.com/settings/main" target="_blank" rel="noopener">설정</a>에서 <b>Allow adding visitor counts on your website</b>를 켜고 저장한 뒤 새로고침하세요.';
+      }
+      rows = notes.map((n, i) => ({ ...n, ko: ko[i], enc: en[i].count }));
+      const noteViews = rows.reduce((s, r) => s + r.ko.count + r.enc, 0);
+      const top = [...rows].sort((a, b) => b.ko.count - a.ko.count)[0];
+      document.getElementById('tiles').innerHTML = [
+        ['전체 조회', fmt(total.count)],
+        ['Dev Notes 조회', fmt(noteViews)],
+        ['글 수', fmt(notes.length)],
+        ['가장 많이 본 글', top && top.ko.count ? esc(top.title.length > 18 ? top.title.slice(0, 17) + '…' : top.title) : '–'],
+      ].map(([k, v]) => `<div class="tile"><b style="${k === '가장 많이 본 글' ? 'font-size:15px;line-height:1.4' : ''}">${v}</b><span>${k}</span></div>`).join('');
+      document.getElementById('pages').innerHTML = pages.map((p, i) => `<tr><td><a href="${p[1]}" target="_blank" rel="noopener">${p[0]}</a></td><td class="num">${fmt(pageCounts[i].count)}</td><td class="num">${fmt(pageCounts[i].unique)}</td></tr>`).join('');
+      renderNotes();
+      document.getElementById('updated').textContent = new Date().toLocaleString('ko-KR') + ' 기준';
+    } catch (e) {
+      document.getElementById('updated').textContent = '불러오지 못했습니다 (' + e.message + '). 잠시 뒤 새로고침하세요.';
+    }
+  })();
+})();
+</script>
+</body>
+</html>
